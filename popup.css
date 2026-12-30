@@ -1,0 +1,247 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  margin: 0;
+  padding: 14px;
+  font: 13px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #14170f;
+  color: #e9eddc;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.logo {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #1d2415;
+  border: 1px solid #2c371f;
+}
+
+.head-text {
+  min-width: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: #9aa588;
+  min-height: 16px;
+  overflow-wrap: anywhere;
+}
+
+.status[data-kind="error"] {
+  color: #ff8f7a;
+}
+
+.status[data-kind="ok"] {
+  color: #b6ff6e;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 10px;
+  transition: filter 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+.primary {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #10160a;
+  background: linear-gradient(180deg, #b6ff6e, #96e94f);
+  box-shadow: 0 4px 18px rgba(150, 233, 79, 0.25);
+}
+
+.primary:not(:disabled):hover {
+  filter: brightness(1.06);
+}
+
+.primary:disabled {
+  background: #2a3220;
+  color: #6f7a5e;
+  box-shadow: none;
+}
+
+.primary-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.hint {
+  margin: 9px 2px 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: #8e9a7c;
+  overflow-wrap: anywhere;
+  min-height: 32px;
+}
+
+.hint[data-kind="error"] {
+  color: #ff8f7a;
+}
+
+.hint[data-kind="ok"] {
+  color: #b6ff6e;
+}
+
+.list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 14px 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #7e8b6c;
+}
+
+.ghost {
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+  color: #9aa588;
+  background: transparent;
+  border: 1px solid #2c371f;
+  border-radius: 7px;
+  line-height: 1;
+}
+
+.ghost:hover {
+  color: #e9eddc;
+  background: #1d2415;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 230px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.list:empty::after {
+  content: "Пока пусто — откройте модель в просмотрщике.";
+  display: block;
+  padding: 12px;
+  font-size: 11.5px;
+  color: #7e8b6c;
+  text-align: center;
+  border: 1px dashed #2c371f;
+  border-radius: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #1a1f13;
+  border: 1px solid #252d1b;
+  border-radius: 10px;
+}
+
+.item-info {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.fmt {
+  flex: none;
+  width: 84px;
+  padding: 6px 4px;
+  font: inherit;
+  font-size: 11px;
+  color: #e9eddc;
+  background: #1d2415;
+  border: 1px solid #2c371f;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.fmt:focus {
+  border-color: #6f8f45;
+}
+
+.item-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e9eddc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-meta {
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: #8e9a7c;
+}
+
+.small {
+  flex: none;
+  padding: 6px 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #10160a;
+  background: #a4f05c;
+}
+
+.small:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.small:disabled {
+  background: #2a3220;
+  color: #6f7a5e;
+}
+
+footer {
+  margin-top: 12px;
+  font-size: 10.5px;
+  color: #66725a;
+  text-align: center;
+}

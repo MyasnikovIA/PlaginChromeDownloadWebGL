@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGL Model Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="head">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="34" height="34">
+        <path d="M32 6 56 20 32 34 8 20Z" fill="#b6ff6e"/>
+        <path d="M8 20 32 34 32 58 8 44Z" fill="#6fbf3c"/>
+        <path d="M56 20 32 34 32 58 56 44Z" fill="#4e9a2a"/>
+      </svg>
+    </div>
+    <div class="head-text">
+      <h1>WebGL Model Downloader</h1>
+      <p id="status" class="status">Проверяю страницу…</p>
+    </div>
+  </header>
+
+  <button id="download-main" class="primary" disabled>
+    <span class="primary-icon" aria-hidden="true">⬇</span>
+    <span>Скачать модель</span>
+  </button>
+
+  <div id="hint" class="hint"></div>
+
+  <div class="list-head">
+    <span>Перехваченные файлы</span>
+    <button id="refresh" class="ghost" title="Обновить список" aria-label="Обновить список">⟳</button>
+  </div>
+
+  <ul id="list" class="list" aria-live="polite"></ul>
+
+  <footer>Файлы сохраняются в папку «Загрузки»</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
